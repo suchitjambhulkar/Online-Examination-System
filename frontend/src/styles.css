@@ -1,0 +1,8 @@
+body { background: #f4f6fb; }
+.layout { display: flex; min-height: 100vh; }
+.sidebar { width: 220px; background: #1f2a44; }
+.sidebar a, .sidebar button { color: #dbe2f4; text-align: left; }
+.sidebar a.active { background: #3454d1; color: #fff; }
+.content { flex: 1; padding: 24px; }
+.timer { font-variant-numeric: tabular-nums; font-size: 1.5rem; }
+@media (max-width: 700px) { .layout { flex-direction: column; } .sidebar { width: 100%; } }
